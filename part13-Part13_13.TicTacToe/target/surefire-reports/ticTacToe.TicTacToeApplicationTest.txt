@@ -1,0 +1,28 @@
+-------------------------------------------------------------------------------
+Test set: ticTacToe.TicTacToeApplicationTest
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 5, Errors: 0, Skipped: 0, Time elapsed: 8.154 s <<< FAILURE! - in ticTacToe.TicTacToeApplicationTest
+samePositionCannotBePlayedTwice(ticTacToe.TicTacToeApplicationTest)  Time elapsed: 0.757 s  <<< FAILURE!
+org.junit.ComparisonFailure: When O clicks on an already chosen position, the turn must not change. The text label should still contain the text "Turn: O". Now the text it contained was: "Turn: X". expected:<Turn: [O]> but was:<Turn: [X]>
+	at ticTacToe.TicTacToeApplicationTest.checkThatSamePositionCannotBePlayedTwice(TicTacToeApplicationTest.java:207)
+	at ticTacToe.TicTacToeApplicationTest.samePositionCannotBePlayedTwice(TicTacToeApplicationTest.java:139)
+
+turnChangesWhenGameIsPlayed2(ticTacToe.TicTacToeApplicationTest)  Time elapsed: 0.912 s  <<< FAILURE!
+java.lang.AssertionError: When the button is clicked and it's O's turn, the text contained by the button should becode 0. Now the text became:  
+	at ticTacToe.TicTacToeApplicationTest.checkTurnChange(TicTacToeApplicationTest.java:131)
+	at ticTacToe.TicTacToeApplicationTest.turnChangesWhenGameIsPlayed2(TicTacToeApplicationTest.java:109)
+
+samePositionCannotBePlayedTwice2(ticTacToe.TicTacToeApplicationTest)  Time elapsed: 0.791 s  <<< FAILURE!
+org.junit.ComparisonFailure: When O clicks on an already chosen position, the turn must not change. The text label should still contain the text "Turn: O". Now the text it contained was: "Turn: X". expected:<Turn: [O]> but was:<Turn: [X]>
+	at ticTacToe.TicTacToeApplicationTest.checkThatSamePositionCannotBePlayedTwice(TicTacToeApplicationTest.java:207)
+	at ticTacToe.TicTacToeApplicationTest.samePositionCannotBePlayedTwice2(TicTacToeApplicationTest.java:145)
+
+samePositionCannotBePlacedTwice3(ticTacToe.TicTacToeApplicationTest)  Time elapsed: 0.593 s  <<< FAILURE!
+java.lang.AssertionError: When the button is clicked and it's the X turn, the text in the button should be X. Not the text in the button was:  
+	at ticTacToe.TicTacToeApplicationTest.checkThatSamePositionCannotBePlayedTwice(TicTacToeApplicationTest.java:201)
+	at ticTacToe.TicTacToeApplicationTest.samePositionCannotBePlacedTwice3(TicTacToeApplicationTest.java:151)
+
+gameCanBeWonOrLost(ticTacToe.TicTacToeApplicationTest)  Time elapsed: 1.527 s  <<< FAILURE!
+java.lang.AssertionError: When the button is clicked and it's X's turn, the text contained by the button should become X. Now the button contained the text:  
+	at ticTacToe.TicTacToeApplicationTest.gameCanBeWonOrLost(TicTacToeApplicationTest.java:166)
+
